@@ -4,7 +4,7 @@
   --muted: #5b6570;
   --line: #e0e5e9;
   --soft: #f4f6f8;
-  --accent: #294f82;
+  --accent: #795a14;
   --page: #ffffff;
   /* Article body text; components inside an article keep their own color. */
   --article-text: #414b55;
@@ -42,7 +42,7 @@ button {
   cursor: pointer;
 }
 ::selection {
-  background: #dce8f6;
+  background: #f3e9ca;
 }
 :focus-visible {
   outline: 2px solid var(--accent);
@@ -2561,7 +2561,7 @@ pre code {
   --muted: #a6adc8;
   --line: #45475a;
   --soft: #181825;
-  --accent: #89b4fa;
+  --accent: #e2c46c;
   --page: #1e1e2e;
   --article-text: #bac2de;
 }
